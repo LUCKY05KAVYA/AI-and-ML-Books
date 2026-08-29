@@ -35,3 +35,6 @@ Explains how multiple agents learn to compete and cooperate, combining RL with g
 9) Agents in the Long Game of AI
 https://lnkd.in/edgkSYai
 Explores how to build AI agents that can reason, plan, and remain reliable over long-term tasks.
+
+<img width="800" height="932" alt="image" src="https://github.com/user-attachments/assets/a9e311b0-e053-4a32-b9de-a35360cad252" />
+
